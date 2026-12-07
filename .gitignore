@@ -1,0 +1,5 @@
+*.zim
+*.o
+fatZimReader
+.vscode
+.DS_Store
